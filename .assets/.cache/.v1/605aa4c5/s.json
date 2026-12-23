@@ -1,1 +1,1 @@
-{"run":"51195006435","url":"","port":"","health":"","restarts":0,"up":20730,"ts":1798001931,"status":"running","err":"Traceback (most recent call last):","next":"GNUHHO/assets-605aa4c5","next_ts":1798001931}
+{"run":"51195006435","url":"","port":"","health":"","restarts":0,"up":21007,"ts":1798002208,"status":"stopped","err":"Traceback (most recent call last):","next":"GNUHHO/assets-605aa4c5","next_ts":1798001931}
